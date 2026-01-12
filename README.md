@@ -70,7 +70,7 @@ Bagian ini menguji kemampuan dalam proses ETL menggunakan Python. Script ETL aka
 
 Alur proses ETL:
 
-**Extract & Cleaning -> Validate -> Transform -> Load(csv)
+**Extract & Cleaning -> Validate -> Transform -> Load(csv)**
 
 ### File Utama:
 - `main.py`: Script utama untuk menjalankan pipeline ETL
