@@ -109,6 +109,7 @@ Bagian ini fokus pada kemampuan membuat visualisasi data untuk mempresentasikan 
 
 ### File Utama:
 - `Data Koperasi Indonesia - Sheet1.csv`: Dataset untuk visualisasi
+- `Dashboard Koperasi Indonesia.pbix`: file visualisasi power bi
 - `README.md`: Instruksi detail untuk visualisasi
 
 ### Cara Menjalankan:
