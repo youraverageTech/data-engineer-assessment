@@ -66,6 +66,20 @@ Assessment ini bertujuan untuk:
 3. membuat DAX untuk metrik seperti total koperasi, total anggota, total koperasi aktif, total anggota pria dan wanita.
 4. membuat visualisasi.
 
+## Visualisasi dashboard
+Visualisasi yang ditampilkan pada dashboard antara lain:
+1. menampilkan metrik KPI seperti total koperasi, total anggota koperasi, total koperasi aktif, dan total karyawan koperasi.
+2. menampilkan persentase status koperasi (aktif, kadaluarsa, belum daftar)
+3. menampilkan persentase koperasi yang melakukan perubahan anggaran
+4. menampilkan persentase koperasi yang melakukan RAT
+5. menampilkan perbandingan gender anggota
+6. menampilkan distribusi jenis dan bentuk koperasi
+7. menampilkan distribusi kelompok koperasi
+8. menampilkan distribusi grade koperasi
+9. menampilkan distribusi koperasi per wilayah (provinsi, kecamatan, kelurahan) menggunakan fitur dropdown
+10. menampilkan 5 provinsi dengan koperasi terbanyak
+11. menampilkan 5 sektor usaha koperasi terbanyak
+
 ## Instruksi Penggunaan
 1. Baca dan pahami struktur dataset.
 2. Gunakan tools visualisasi data seperti Python (matplotlib, seaborn, plotly), Tableau, Power BI, atau Excel untuk membuat visualisasi.
@@ -73,7 +87,7 @@ Assessment ini bertujuan untuk:
    - Distribusi koperasi per provinsi
    - Jenis koperasi yang paling umum
    - Status grade koperasi
-   - Tren jumlah anggota berdasarkan jenis kelamin
+   - Perbandingan jumlah anggota berdasarkan jenis kelamin
    - Peta distribusi koperasi menggunakan koordinat latitude dan longitude
 4. Dokumentasikan analisis dan insight yang diperoleh dari visualisasi.
 
@@ -81,3 +95,6 @@ Assessment ini bertujuan untuk:
 - Pastikan untuk membersihkan data jika diperlukan sebelum visualisasi.
 - Gunakan visualisasi yang sesuai dengan jenis data (kategorikal, numerik, geografis).
 - Simpan hasil visualisasi dalam format yang mudah dibagikan (PNG, PDF, HTML).
+
+## Tampilan Dashboard
+![alt text](image.png)
