@@ -1,0 +1,128 @@
+2026-Jan-11-21:21:21 : Memulai proses ETL.
+2026-Jan-11-21:21:21 : Memulai proses ekstraksi data.
+2026-Jan-11-21:21:22 : Memulai proses pembersihan data.
+2026-Jan-11-21:21:22 : Pembersihan data selesai dilakukan.
+2026-Jan-11-21:21:22 : Extraksi data selesai dilakukan.
+2026-Jan-11-21:21:22 : Memulai proses validasi data.
+2026-Jan-11-21:23:01 : Memulai proses ETL.
+2026-Jan-11-21:23:01 : Memulai proses ekstraksi data.
+2026-Jan-11-21:23:01 : Memulai proses pembersihan data.
+2026-Jan-11-21:23:01 : Pembersihan data selesai dilakukan.
+2026-Jan-11-21:23:01 : Extraksi data selesai dilakukan.
+2026-Jan-11-21:23:01 : Memulai proses validasi data.
+2026-Jan-11-21:24:11 : Memulai proses ETL.
+2026-Jan-11-21:24:11 : Memulai proses ekstraksi data.
+2026-Jan-11-21:24:11 : Memulai proses pembersihan data.
+2026-Jan-11-21:24:11 : Pembersihan data selesai dilakukan.
+2026-Jan-11-21:24:11 : Extraksi data selesai dilakukan.
+2026-Jan-11-21:24:11 : Memulai proses validasi data.
+2026-Jan-11-21:24:11 : Terdapat 163 data pada kolom Alamat4 yang tidak sesuai dengan master data. Proses validasi dihentikan.
+2026-Jan-11-22:38:33 : Memulai proses ETL.
+2026-Jan-11-22:38:33 : Memulai proses ekstraksi data.
+2026-Jan-11-22:38:33 : Memulai proses pembersihan data.
+2026-Jan-11-22:38:33 : Pembersihan data selesai dilakukan.
+2026-Jan-11-22:38:33 : Extraksi data selesai dilakukan.
+2026-Jan-11-22:38:33 : Memulai proses validasi data.
+2026-Jan-11-22:38:33 : Terdapat 88 data pada kolom Alamat4 yang tidak sesuai dengan master data. Proses validasi dihentikan.
+2026-Jan-11-22:57:36 : Memulai proses ETL.
+2026-Jan-11-22:57:36 : Memulai proses ekstraksi data.
+2026-Jan-11-22:57:36 : Memulai proses pembersihan data.
+2026-Jan-11-23:08:22 : Memulai proses ETL.
+2026-Jan-11-23:08:22 : Memulai proses ekstraksi data.
+2026-Jan-11-23:08:22 : Memulai proses pembersihan data.
+2026-Jan-11-23:09:04 : Pembersihan data selesai dilakukan.
+2026-Jan-11-23:09:04 : Extraksi data selesai dilakukan.
+2026-Jan-11-23:09:04 : Memulai proses validasi data.
+2026-Jan-11-23:10:11 : Memulai proses ETL.
+2026-Jan-11-23:10:11 : Memulai proses ekstraksi data.
+2026-Jan-11-23:10:11 : Memulai proses pembersihan data.
+2026-Jan-11-23:10:53 : Pembersihan data selesai dilakukan.
+2026-Jan-11-23:10:53 : Extraksi data selesai dilakukan.
+2026-Jan-11-23:10:53 : Memulai proses validasi data.
+2026-Jan-11-23:10:53 : Terdapat 18 data pada kolom daerah yang tidak sesuai dengan master data. Proses validasi dihentikan.
+2026-Jan-11-23:18:29 : Memulai proses ETL.
+2026-Jan-11-23:18:29 : Memulai proses ekstraksi data.
+2026-Jan-11-23:18:29 : Memulai proses pembersihan data.
+2026-Jan-11-23:19:09 : Pembersihan data selesai dilakukan.
+2026-Jan-11-23:19:09 : Extraksi data selesai dilakukan.
+2026-Jan-11-23:19:09 : Memulai proses validasi data.
+2026-Jan-11-23:19:09 : Validasi data selesai dilakukan. Data dinyatakan valid.
+2026-Jan-11-23:19:09 : Memulai proses transformasi data.
+2026-Jan-11-23:19:52 : Memulai proses ETL.
+2026-Jan-11-23:19:52 : Memulai proses ekstraksi data.
+2026-Jan-11-23:19:52 : Memulai proses pembersihan data.
+2026-Jan-11-23:21:00 : Pembersihan data selesai dilakukan.
+2026-Jan-11-23:21:00 : Extraksi data selesai dilakukan.
+2026-Jan-11-23:21:00 : Memulai proses validasi data.
+2026-Jan-11-23:21:00 : Validasi data selesai dilakukan. Data dinyatakan valid.
+2026-Jan-11-23:21:00 : Memulai proses transformasi data.
+2026-Jan-11-23:21:00 : Transformasi data selesai dilakukan.
+2026-Jan-11-23:21:00 : Memulai proses penyimpanan data yang telah diproses.
+2026-Jan-11-23:21:00 : Gagal menyimpan data: Cannot save file into a non-existent directory: '\2-etl-assessment\data'
+2026-Jan-11-23:22:19 : Memulai proses ETL.
+2026-Jan-11-23:22:19 : Memulai proses ekstraksi data.
+2026-Jan-11-23:22:19 : Memulai proses pembersihan data.
+2026-Jan-11-23:24:01 : Pembersihan data selesai dilakukan.
+2026-Jan-11-23:24:01 : Extraksi data selesai dilakukan.
+2026-Jan-11-23:24:01 : Memulai proses validasi data.
+2026-Jan-11-23:24:01 : Validasi data selesai dilakukan. Data dinyatakan valid.
+2026-Jan-11-23:24:01 : Memulai proses transformasi data.
+2026-Jan-11-23:24:01 : Transformasi data selesai dilakukan.
+2026-Jan-11-23:24:01 : Memulai proses penyimpanan data yang telah diproses.
+2026-Jan-11-23:24:01 : Data yang telah diproses berhasil disimpan.
+2026-Jan-11-23:24:01 : Proses ETL selesai.
+2026-Jan-11-23:28:44 : Memulai proses ETL.
+2026-Jan-11-23:28:44 : Memulai proses ekstraksi data.
+2026-Jan-11-23:28:44 : Memulai proses pembersihan data.
+2026-Jan-11-23:29:35 : Pembersihan data selesai dilakukan.
+2026-Jan-11-23:29:35 : Extraksi data selesai dilakukan.
+2026-Jan-11-23:29:35 : Memulai proses validasi data.
+2026-Jan-11-23:29:35 : Validasi data selesai dilakukan. Data dinyatakan valid.
+2026-Jan-11-23:29:35 : Memulai proses transformasi data.
+2026-Jan-11-23:29:35 : Transformasi data selesai dilakukan.
+2026-Jan-11-23:29:35 : Memulai proses penyimpanan data yang telah diproses.
+2026-Jan-11-23:29:35 : Data yang telah diproses berhasil disimpan.
+2026-Jan-11-23:29:35 : Proses ETL selesai.
+2026-Jan-11-23:29:35 : Total waktu eksekusi ETL: 0:00:50.694751
+2026-Jan-11-23:34:40 : Memulai proses ETL.
+2026-Jan-11-23:34:40 : Memulai proses ekstraksi data.
+2026-Jan-11-23:34:40 : Memulai proses pembersihan data.
+2026-Jan-11-23:34:42 : Pembersihan data selesai dilakukan.
+2026-Jan-11-23:34:42 : Extraksi data selesai dilakukan.
+2026-Jan-11-23:34:42 : Memulai proses validasi data.
+2026-Jan-11-23:34:42 : Terdapat 3 data pada kolom daerah yang tidak sesuai dengan master data. Proses validasi dihentikan.
+2026-Jan-11-23:36:12 : Memulai proses ETL.
+2026-Jan-11-23:36:12 : Memulai proses ekstraksi data.
+2026-Jan-11-23:36:12 : Memulai proses pembersihan data.
+2026-Jan-11-23:36:16 : Pembersihan data selesai dilakukan.
+2026-Jan-11-23:36:16 : Extraksi data selesai dilakukan.
+2026-Jan-11-23:36:16 : Memulai proses validasi data.
+2026-Jan-11-23:36:16 : Terdapat 3 data pada kolom daerah yang tidak sesuai dengan master data. Proses validasi dihentikan.
+2026-Jan-11-23:41:16 : Memulai proses ETL.
+2026-Jan-11-23:41:16 : Memulai proses ekstraksi data.
+2026-Jan-11-23:41:16 : Memulai proses pembersihan data.
+2026-Jan-11-23:41:20 : Pembersihan data selesai dilakukan.
+2026-Jan-11-23:41:20 : Extraksi data selesai dilakukan.
+2026-Jan-11-23:41:20 : Memulai proses validasi data.
+2026-Jan-11-23:41:20 : Validasi data selesai dilakukan. Data dinyatakan valid.
+2026-Jan-11-23:41:20 : Memulai proses transformasi data.
+2026-Jan-11-23:41:20 : Transformasi data selesai dilakukan.
+2026-Jan-11-23:41:20 : Memulai proses penyimpanan data yang telah diproses.
+2026-Jan-11-23:41:20 : Data yang telah diproses berhasil disimpan.
+2026-Jan-11-23:41:20 : Proses ETL selesai.
+2026-Jan-11-23:41:20 : Total waktu eksekusi ETL: 0:00:04.200029
+2026-Jan-11-23:51:45 : Memulai proses ETL.
+2026-Jan-11-23:51:45 : Memulai proses ekstraksi data.
+2026-Jan-11-23:51:45 : Memulai proses pembersihan data.
+2026-Jan-11-23:51:50 : Pembersihan data selesai dilakukan.
+2026-Jan-11-23:51:50 : Extraksi data selesai dilakukan.
+2026-Jan-11-23:51:50 : Memulai proses validasi data.
+2026-Jan-11-23:51:50 : Terdapat 3 data pada kolom daerah yang tidak sesuai dengan master data. Proses validasi dihentikan.
+2026-Jan-11-23:51:50 : Data pada kolom daerah mempunyai nilai yang tidak sesuai dengan master data: ['Pahuwato']
+2026-Jan-11-23:51:50 : Validasi data selesai dilakukan. Data dinyatakan valid.
+2026-Jan-11-23:51:50 : Memulai proses transformasi data.
+2026-Jan-11-23:51:50 : Transformasi data selesai dilakukan.
+2026-Jan-11-23:51:50 : Memulai proses penyimpanan data yang telah diproses.
+2026-Jan-11-23:51:50 : Data yang telah diproses berhasil disimpan.
+2026-Jan-11-23:51:50 : Proses ETL selesai.
+2026-Jan-11-23:51:50 : Total waktu eksekusi ETL: 0:00:04.781075
